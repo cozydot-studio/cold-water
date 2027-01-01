@@ -2,6 +2,8 @@
 
 Cold Water is a second opinion before you install or trust something you found online. Give Claude an AI skill, a GitHub repo, a prompt, or an article. It reads the source without running anything in it, and gives you one of three verdicts: skip it, keep one piece, or worth trying.
 
+Cold Water is for adults aged 18 and over.
+
 ## What it looks for
 
 - **Hidden risks:** invisible text, hidden comments, commands that download and run code, and requests for your keys or passwords.
@@ -23,7 +25,7 @@ You can also ask it to find the three biggest weaknesses in your own idea or dra
 Cold Water is one skill made of written instructions. It contains no scripts, hooks, or servers.
 
 - **Commands:** when Claude can run commands, the skill asks it to take a first look with its own read-only commands, such as listing files and counting suspicious patterns.
-- **Files:** to look inside a zip file, Claude may unpack it into a new empty folder on your computer or in its workspace. Delete that folder when you are done.
+- **Files:** to look inside a `.zip` or `.skill` file, Claude may unpack it into a new empty folder on your computer or in its workspace. Delete that folder when you are done.
 - **Links:** if you give Claude a link, it opens that page with its own web tools.
 - **Sends:** nothing goes to CozyDot Studio. There is no account, analytics, or advertising. Claude processes what you share under Anthropic's terms.
 

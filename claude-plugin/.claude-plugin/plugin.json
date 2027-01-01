@@ -2,7 +2,7 @@
   "name": "cold-water",
   "displayName": "Cold Water",
   "version": "0.5.0",
-  "description": "Checks an AI skill, repo, prompt or article before you install or trust it. Looks for hidden text, risky commands, sales funnels and empty hype, then gives a plain verdict: skip it, keep one piece, or worth trying.",
+  "description": "Checks an AI skill, repo, prompt or article before you install or trust it. Looks for hidden text, risky commands, sales funnels and empty hype, then gives a plain verdict: skip it, keep one piece, or worth trying. For adults 18 and over.",
   "author": {
     "name": "Mocha",
     "url": "https://cozydot.app",
