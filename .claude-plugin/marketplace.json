@@ -1,0 +1,13 @@
+{
+  "name": "cold-water",
+  "owner": {
+    "name": "Mocha"
+  },
+  "plugins": [
+    {
+      "name": "cold-water",
+      "source": "./",
+      "description": "Checks an AI skill, repo, prompt or article before you install or trust it: a read-only local pre-scan for hidden text, risky commands and secret access, then a plain verdict of skip it, keep one piece, or worth trying."
+    }
+  ]
+}

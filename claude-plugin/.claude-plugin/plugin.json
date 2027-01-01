@@ -1,0 +1,22 @@
+{
+  "name": "cold-water",
+  "displayName": "Cold Water",
+  "version": "0.5.0",
+  "description": "Checks an AI skill, repo, prompt or article before you install or trust it. Looks for hidden text, risky commands, sales funnels and empty hype, then gives a plain verdict: skip it, keep one piece, or worth trying.",
+  "author": {
+    "name": "Mocha",
+    "url": "https://cozydot.app",
+    "email": "hello@cozydot.app"
+  },
+  "homepage": "https://github.com/cozydot-studio/cold-water/tree/main/claude-plugin",
+  "repository": "https://github.com/cozydot-studio/cold-water",
+  "license": "MIT",
+  "keywords": [
+    "skill-review",
+    "security",
+    "prompt-injection",
+    "preflight",
+    "red-flags"
+  ],
+  "privacyPolicyUrl": "https://github.com/cozydot-studio/cold-water/blob/main/claude-plugin/PRIVACY.md"
+}

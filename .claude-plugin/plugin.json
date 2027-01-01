@@ -1,0 +1,20 @@
+{
+  "name": "cold-water",
+  "displayName": "Cold Water",
+  "version": "0.5.0",
+  "description": "Checks an AI skill, repo, prompt or article before you install or trust it: a read-only local pre-scan for hidden text, risky commands and secret access, then a plain verdict of skip it, keep one piece, or worth trying.",
+  "author": {
+    "name": "Mocha",
+    "url": "https://cozydot.app"
+  },
+  "homepage": "https://github.com/cozydot-studio/cold-water",
+  "repository": "https://github.com/cozydot-studio/cold-water",
+  "license": "MIT",
+  "keywords": [
+    "skill-review",
+    "security",
+    "prompt-injection",
+    "preflight",
+    "red-flags"
+  ]
+}

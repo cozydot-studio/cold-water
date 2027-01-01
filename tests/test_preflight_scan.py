@@ -1,4 +1,4 @@
-"""Reproducible unit tests and security PoCs for scripts/preflight_scan.py.
+"""Reproducible unit tests and security PoCs for skills/cold-water/scripts/preflight_scan.py.
 
 Run from the skill root:
   python3 -m unittest discover -s tests
@@ -18,7 +18,7 @@ import unittest
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SCRIPT = ROOT / "scripts" / "preflight_scan.py"
+SCRIPT = ROOT / "skills" / "cold-water" / "scripts" / "preflight_scan.py"
 README = ROOT / "README.md"
 
 
@@ -284,6 +284,23 @@ class TestPreflightScan(unittest.TestCase):
             self.assertIn("FLAG:symlink", res_zip.stdout)
             self.assertIn("FLAG:piped-remote-exec", res_zip.stdout)
             self.assertIn("over_limit", res_zip.stdout)
+
+
+class DirectoryEditionTest(unittest.TestCase):
+    """claude-plugin/ must match build_plugin.py and ship text only."""
+
+    def test_directory_edition_is_in_sync_and_has_no_scripts(self):
+        sys.path.insert(0, str(ROOT))
+        import build_plugin
+
+        for path, text in build_plugin.outputs().items():
+            self.assertEqual(path.read_text(encoding="utf-8"), text, f"{path} is stale; run python3 build_plugin.py")
+        skill = (ROOT / "claude-plugin" / "skills" / "cold-water" / "SKILL.md").read_text(encoding="utf-8")
+        self.assertNotIn("preflight_scan", skill)
+        allowed = {".md", ".json", ".png", ""}
+        for path in (ROOT / "claude-plugin").rglob("*"):
+            if path.is_file() and path.name != ".DS_Store":
+                self.assertIn(path.suffix if path.name != "LICENSE" else "", allowed, str(path))
 
 
 if __name__ == "__main__":
