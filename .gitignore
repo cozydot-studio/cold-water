@@ -3,3 +3,6 @@
 .env.*
 *.p8
 *.pem
+__pycache__/
+*.pyc
+
